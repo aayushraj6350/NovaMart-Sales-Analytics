@@ -1,0 +1,601 @@
+customer_id,customer_name,email,segment,region_id,acquisition_date
+CUST-1001,Joseph Johnson,joseph.johnson769@example.com,Consumer,REG-04,2023-05-23
+CUST-1002,Susan Mehta,susan.mehta768@example.com,Small Business,REG-02,2024-08-27
+CUST-1003,Sneha Williams,sneha.williams40@example.com,Consumer,REG-04,2024-06-01
+CUST-1004,Patricia Scott,patricia.scott213@example.com,Corporate,REG-07,2023-08-14
+CUST-1005,Arjun Nguyen,arjun.nguyen294@example.com,Corporate,REG-01,2023-06-13
+CUST-1006,Sneha Perez,sneha.perez294@example.com,Consumer,REG-06,2023-04-15
+CUST-1007,Barbara Harris,barbara.harris109@example.com,Consumer,REG-06,2024-09-10
+CUST-1008,Kimberly Schmidt,kimberly.schmidt54@example.com,Corporate,REG-02,2024-01-23
+CUST-1009,David Scott,david.scott310@example.com,Corporate,REG-06,2024-08-14
+CUST-1010,Anthony Singh,anthony.singh81@example.com,Consumer,REG-04,2023-10-24
+CUST-1011,David Weber,david.weber248@example.com,Small Business,REG-07,2023-10-12
+CUST-1012,Kavita Sharma,kavita.sharma864@example.com,Consumer,REG-06,2023-12-30
+CUST-1013,Mark Patel,mark.patel283@example.com,Corporate,REG-02,2024-09-15
+CUST-1014,Nancy Wright,nancy.wright756@example.com,Consumer,REG-08,2024-01-24
+CUST-1015,Andrew Hoffmann,andrew.hoffmann665@example.com,Corporate,REG-04,2023-11-29
+CUST-1016,Linda Anderson,linda.anderson851@example.com,Consumer,REG-06,2024-02-15
+CUST-1017,Andrew Jones,andrew.jones226@example.com,Small Business,REG-06,2023-08-06
+CUST-1018,Emma Sanchez,emma.sanchez915@example.com,Small Business,REG-08,2023-05-27
+CUST-1019,Kimberly Rodriguez,kimberly.rodriguez262@example.com,Corporate,REG-05,2024-08-21
+CUST-1020,Sneha Becker,sneha.becker607@example.com,Consumer,REG-04,2023-05-22
+CUST-1021,Sophie Young,sophie.young103@example.com,Corporate,REG-02,2023-06-06
+CUST-1022,Daniel Müller,daniel.müller706@example.com,Consumer,REG-02,2024-01-30
+CUST-1023,Ronald Hill,ronald.hill489@example.com,Corporate,REG-01,2024-11-27
+CUST-1024,Joseph Mehta,joseph.mehta916@example.com,Corporate,REG-05,2024-10-18
+CUST-1025,Amanda Davis,amanda.davis310@example.com,Consumer,REG-08,2023-01-04
+CUST-1026,Kimberly Allen,kimberly.allen790@example.com,Consumer,REG-02,2024-10-02
+CUST-1027,Kenneth Fischer,kenneth.fischer664@example.com,Consumer,REG-04,2023-06-06
+CUST-1028,Melissa Rao,melissa.rao175@example.com,Corporate,REG-01,2024-09-05
+CUST-1029,Carol Young,carol.young29@example.com,Consumer,REG-06,2023-11-11
+CUST-1030,Steven Brown,steven.brown256@example.com,Small Business,REG-02,2023-03-29
+CUST-1031,Felix Schneider,felix.schneider80@example.com,Small Business,REG-03,2023-05-12
+CUST-1032,Lucas Scott,lucas.scott179@example.com,Consumer,REG-07,2023-08-05
+CUST-1033,Mia Rao,mia.rao757@example.com,Corporate,REG-05,2024-02-13
+CUST-1034,Melissa Lewis,melissa.lewis931@example.com,Consumer,REG-02,2023-09-11
+CUST-1035,Donald Jones,donald.jones356@example.com,Consumer,REG-04,2024-08-25
+CUST-1036,Donald Smith,donald.smith82@example.com,Corporate,REG-01,2023-08-23
+CUST-1037,William Becker,william.becker42@example.com,Small Business,REG-02,2024-06-10
+CUST-1038,Steven Moore,steven.moore695@example.com,Consumer,REG-03,2024-08-07
+CUST-1039,Lucas Thomas,lucas.thomas813@example.com,Consumer,REG-07,2023-07-14
+CUST-1040,Richard Miller,richard.miller684@example.com,Consumer,REG-07,2024-02-25
+CUST-1041,Aditya Meyer,aditya.meyer756@example.com,Consumer,REG-02,2023-03-04
+CUST-1042,Rahul Reddy,rahul.reddy357@example.com,Corporate,REG-02,2023-09-12
+CUST-1043,Anthony Gonzalez,anthony.gonzalez559@example.com,Consumer,REG-07,2023-07-07
+CUST-1044,Emily Robinson,emily.robinson265@example.com,Small Business,REG-02,2024-03-29
+CUST-1045,Richard Brown,richard.brown677@example.com,Small Business,REG-01,2023-04-06
+CUST-1046,Steven Hernandez,steven.hernandez426@example.com,Consumer,REG-04,2024-02-15
+CUST-1047,Linda Hernandez,linda.hernandez398@example.com,Consumer,REG-07,2023-09-29
+CUST-1048,Kavita Jackson,kavita.jackson443@example.com,Corporate,REG-08,2023-06-08
+CUST-1049,Anthony Jackson,anthony.jackson232@example.com,Small Business,REG-01,2023-11-18
+CUST-1050,Linda Brown,linda.brown608@example.com,Consumer,REG-03,2023-02-28
+CUST-1051,Sophie Garcia,sophie.garcia881@example.com,Consumer,REG-02,2024-11-22
+CUST-1052,Steven Sanchez,steven.sanchez132@example.com,Small Business,REG-04,2024-08-15
+CUST-1053,Jennifer Flores,jennifer.flores93@example.com,Consumer,REG-06,2023-09-25
+CUST-1054,Mark Patel,mark.patel743@example.com,Consumer,REG-05,2024-02-10
+CUST-1055,Thomas Patel,thomas.patel670@example.com,Consumer,REG-06,2023-03-16
+CUST-1056,Mary Robinson,mary.robinson646@example.com,Small Business,REG-02,2023-03-17
+CUST-1057,Leon Wilson,leon.wilson528@example.com,Consumer,REG-06,2023-03-12
+CUST-1058,Ashley White,ashley.white301@example.com,Consumer,REG-05,2024-09-18
+CUST-1059,Lea Smith,lea.smith693@example.com,Corporate,REG-05,2024-11-10
+CUST-1060,Susan Wagner,susan.wagner147@example.com,Consumer,REG-02,2024-07-20
+CUST-1061,Karen Moore,karen.moore298@example.com,Corporate,REG-06,2023-07-28
+CUST-1062,Kimberly Allen,kimberly.allen510@example.com,Consumer,REG-01,2023-04-05
+CUST-1063,Sneha Fischer,sneha.fischer293@example.com,Consumer,REG-06,2023-05-14
+CUST-1064,Kimberly Hernandez,kimberly.hernandez769@example.com,Consumer,REG-07,2024-07-28
+CUST-1065,Mary Davis,mary.davis87@example.com,Small Business,REG-03,2024-07-12
+CUST-1066,Robert Fischer,robert.fischer388@example.com,Corporate,REG-03,2024-03-16
+CUST-1067,Thomas Williams,thomas.williams325@example.com,Consumer,REG-01,2024-01-02
+CUST-1068,Mark Mehta,mark.mehta265@example.com,Corporate,REG-06,2024-07-27
+CUST-1069,Ananya Flores,ananya.flores777@example.com,Consumer,REG-04,2023-06-16
+CUST-1070,Matthew Wagner,matthew.wagner432@example.com,Consumer,REG-06,2024-02-26
+CUST-1071,Ashley Moore,ashley.moore173@example.com,Corporate,REG-02,2024-01-27
+CUST-1072,Robert Weber,robert.weber491@example.com,Consumer,REG-08,2023-12-25
+CUST-1073,Michelle Schneider,michelle.schneider824@example.com,Small Business,REG-04,2023-01-25
+CUST-1074,Anthony Sanchez,anthony.sanchez346@example.com,Consumer,REG-02,2023-10-13
+CUST-1075,George Verma,george.verma531@example.com,Consumer,REG-06,2023-01-29
+CUST-1076,Joseph Wagner,joseph.wagner277@example.com,Consumer,REG-05,2023-02-09
+CUST-1077,Susan Hill,susan.hill454@example.com,Consumer,REG-06,2024-03-22
+CUST-1078,Sophie Davis,sophie.davis404@example.com,Small Business,REG-04,2023-09-18
+CUST-1079,Jennifer Singh,jennifer.singh456@example.com,Consumer,REG-04,2024-01-08
+CUST-1080,Vikram Jones,vikram.jones981@example.com,Corporate,REG-06,2024-09-30
+CUST-1081,Kevin Patel,kevin.patel878@example.com,Consumer,REG-05,2024-06-03
+CUST-1082,Michelle Patel,michelle.patel428@example.com,Consumer,REG-05,2024-07-21
+CUST-1083,Thomas Gonzalez,thomas.gonzalez440@example.com,Corporate,REG-07,2024-11-24
+CUST-1084,Matthew Flores,matthew.flores592@example.com,Consumer,REG-01,2023-11-08
+CUST-1085,Joshua Wilson,joshua.wilson450@example.com,Corporate,REG-06,2024-04-21
+CUST-1086,Neha Lewis,neha.lewis701@example.com,Consumer,REG-08,2023-06-23
+CUST-1087,David Jackson,david.jackson537@example.com,Corporate,REG-06,2023-04-06
+CUST-1088,Steven Mehta,steven.mehta327@example.com,Consumer,REG-04,2023-05-31
+CUST-1089,Patricia Williams,patricia.williams260@example.com,Small Business,REG-02,2024-04-11
+CUST-1090,Rohan Wagner,rohan.wagner654@example.com,Corporate,REG-07,2024-05-21
+CUST-1091,Rahul Thomas,rahul.thomas161@example.com,Corporate,REG-01,2023-04-20
+CUST-1092,Sneha Anderson,sneha.anderson190@example.com,Corporate,REG-08,2023-02-21
+CUST-1093,Ashley Schulz,ashley.schulz878@example.com,Consumer,REG-03,2024-04-20
+CUST-1094,Lea Scott,lea.scott619@example.com,Consumer,REG-08,2024-09-19
+CUST-1095,Maximilian Ramirez,maximilian.ramirez860@example.com,Small Business,REG-08,2023-06-12
+CUST-1096,Lucas Lewis,lucas.lewis275@example.com,Corporate,REG-05,2024-06-17
+CUST-1097,Felix Sharma,felix.sharma254@example.com,Consumer,REG-02,2023-10-20
+CUST-1098,Steven Moore,steven.moore353@example.com,Consumer,REG-02,2023-05-22
+CUST-1099,Karen Anderson,karen.anderson402@example.com,Corporate,REG-04,2023-03-07
+CUST-1100,Rohan Clark,rohan.clark348@example.com,Corporate,REG-07,2023-03-05
+CUST-1101,Mark Fischer,mark.fischer440@example.com,Consumer,REG-01,2024-08-12
+CUST-1102,Ronald Walker,ronald.walker16@example.com,Small Business,REG-05,2024-02-04
+CUST-1103,Rohan Wright,rohan.wright775@example.com,Corporate,REG-04,2024-05-14
+CUST-1104,Donald Moore,donald.moore456@example.com,Consumer,REG-07,2023-12-11
+CUST-1105,Rahul Reddy,rahul.reddy179@example.com,Small Business,REG-03,2024-09-29
+CUST-1106,Leon Johnson,leon.johnson938@example.com,Consumer,REG-01,2023-03-27
+CUST-1107,Sneha Rodriguez,sneha.rodriguez897@example.com,Consumer,REG-01,2023-09-24
+CUST-1108,Ronald Lee,ronald.lee226@example.com,Consumer,REG-06,2024-01-24
+CUST-1109,Emily Rao,emily.rao984@example.com,Corporate,REG-05,2023-03-25
+CUST-1110,Lucas Johnson,lucas.johnson777@example.com,Corporate,REG-06,2023-08-18
+CUST-1111,William Kapoor,william.kapoor990@example.com,Corporate,REG-01,2023-09-11
+CUST-1112,Betty Fischer,betty.fischer30@example.com,Corporate,REG-04,2023-05-10
+CUST-1113,Lucas Patel,lucas.patel127@example.com,Corporate,REG-04,2024-04-21
+CUST-1114,Paul Kapoor,paul.kapoor387@example.com,Consumer,REG-02,2023-06-17
+CUST-1115,Michelle Miller,michelle.miller602@example.com,Consumer,REG-05,2024-08-12
+CUST-1116,Ronald Sanchez,ronald.sanchez974@example.com,Corporate,REG-02,2024-08-29
+CUST-1117,Ashley Miller,ashley.miller723@example.com,Corporate,REG-02,2024-08-02
+CUST-1118,Jennifer Thompson,jennifer.thompson555@example.com,Consumer,REG-06,2023-03-12
+CUST-1119,Maximilian Verma,maximilian.verma359@example.com,Consumer,REG-07,2024-05-16
+CUST-1120,Susan Ramirez,susan.ramirez993@example.com,Consumer,REG-08,2023-06-06
+CUST-1121,Vikram Lopez,vikram.lopez761@example.com,Corporate,REG-05,2024-09-22
+CUST-1122,Leon Kapoor,leon.kapoor505@example.com,Consumer,REG-05,2023-11-27
+CUST-1123,Ashley Fischer,ashley.fischer967@example.com,Consumer,REG-08,2023-09-07
+CUST-1124,Aditya Torres,aditya.torres634@example.com,Corporate,REG-06,2023-01-30
+CUST-1125,Emma Weber,emma.weber342@example.com,Consumer,REG-04,2023-12-30
+CUST-1126,Kimberly Perez,kimberly.perez296@example.com,Small Business,REG-05,2024-07-23
+CUST-1127,Mary King,mary.king980@example.com,Consumer,REG-04,2024-02-21
+CUST-1128,Felix Scott,felix.scott786@example.com,Consumer,REG-08,2024-10-23
+CUST-1129,Felix Lewis,felix.lewis821@example.com,Consumer,REG-05,2023-08-15
+CUST-1130,Rahul Gupta,rahul.gupta259@example.com,Consumer,REG-06,2024-04-29
+CUST-1131,Lea Thompson,lea.thompson445@example.com,Small Business,REG-06,2023-12-27
+CUST-1132,Kavita Moore,kavita.moore323@example.com,Consumer,REG-02,2023-07-17
+CUST-1133,Kevin Davis,kevin.davis770@example.com,Corporate,REG-03,2023-07-16
+CUST-1134,Margaret Nair,margaret.nair505@example.com,Consumer,REG-05,2023-04-13
+CUST-1135,Anthony Jackson,anthony.jackson242@example.com,Consumer,REG-05,2023-01-15
+CUST-1136,Leon Rodriguez,leon.rodriguez290@example.com,Consumer,REG-01,2024-07-20
+CUST-1137,Donna Gupta,donna.gupta976@example.com,Consumer,REG-08,2023-04-16
+CUST-1138,Mary Torres,mary.torres301@example.com,Consumer,REG-08,2023-12-15
+CUST-1139,Lisa Brown,lisa.brown268@example.com,Small Business,REG-08,2023-04-27
+CUST-1140,William Sanchez,william.sanchez513@example.com,Consumer,REG-01,2023-06-05
+CUST-1141,Karen Schmidt,karen.schmidt586@example.com,Small Business,REG-02,2023-09-12
+CUST-1142,Jessica Scott,jessica.scott792@example.com,Consumer,REG-04,2024-06-19
+CUST-1143,Ronald Lewis,ronald.lewis940@example.com,Consumer,REG-07,2023-11-09
+CUST-1144,Linda Flores,linda.flores993@example.com,Corporate,REG-04,2024-10-02
+CUST-1145,Margaret Taylor,margaret.taylor686@example.com,Consumer,REG-04,2023-06-27
+CUST-1146,Elizabeth Hernandez,elizabeth.hernandez12@example.com,Consumer,REG-08,2023-10-26
+CUST-1147,Robert Anderson,robert.anderson305@example.com,Corporate,REG-08,2023-03-14
+CUST-1148,Sandra Hoffmann,sandra.hoffmann280@example.com,Corporate,REG-04,2024-03-11
+CUST-1149,Joseph Wright,joseph.wright240@example.com,Corporate,REG-05,2023-05-26
+CUST-1150,Elizabeth Brown,elizabeth.brown179@example.com,Corporate,REG-05,2024-03-25
+CUST-1151,Jessica Robinson,jessica.robinson715@example.com,Consumer,REG-07,2023-10-06
+CUST-1152,Maximilian Wright,maximilian.wright515@example.com,Consumer,REG-01,2024-03-18
+CUST-1153,Carol Hill,carol.hill266@example.com,Consumer,REG-04,2024-11-21
+CUST-1154,John Rao,john.rao698@example.com,Corporate,REG-01,2023-06-29
+CUST-1155,Lucas King,lucas.king677@example.com,Consumer,REG-05,2023-07-05
+CUST-1156,Vikram Sharma,vikram.sharma843@example.com,Consumer,REG-02,2024-04-26
+CUST-1157,George Clark,george.clark351@example.com,Consumer,REG-02,2023-06-14
+CUST-1158,Brian Clark,brian.clark720@example.com,Consumer,REG-07,2024-07-17
+CUST-1159,Robert Robinson,robert.robinson100@example.com,Consumer,REG-06,2023-04-29
+CUST-1160,Rahul Meyer,rahul.meyer536@example.com,Corporate,REG-01,2024-11-04
+CUST-1161,Mia Robinson,mia.robinson433@example.com,Consumer,REG-06,2024-09-29
+CUST-1162,Emma Sharma,emma.sharma462@example.com,Corporate,REG-04,2023-10-01
+CUST-1163,Thomas Hoffmann,thomas.hoffmann304@example.com,Consumer,REG-08,2023-05-05
+CUST-1164,Patricia Sharma,patricia.sharma633@example.com,Corporate,REG-03,2023-11-15
+CUST-1165,Mary Scott,mary.scott427@example.com,Consumer,REG-02,2024-04-17
+CUST-1166,Jessica Verma,jessica.verma862@example.com,Consumer,REG-05,2024-06-05
+CUST-1167,Andrew Clark,andrew.clark864@example.com,Consumer,REG-08,2023-09-07
+CUST-1168,Kavita Scott,kavita.scott158@example.com,Consumer,REG-03,2023-03-13
+CUST-1169,Emily Kapoor,emily.kapoor818@example.com,Small Business,REG-06,2024-06-03
+CUST-1170,Andrew Schneider,andrew.schneider12@example.com,Consumer,REG-05,2024-08-24
+CUST-1171,Felix Meyer,felix.meyer162@example.com,Consumer,REG-08,2023-12-20
+CUST-1172,Brian Scott,brian.scott791@example.com,Corporate,REG-08,2023-11-26
+CUST-1173,Anthony Gupta,anthony.gupta254@example.com,Corporate,REG-04,2024-02-25
+CUST-1174,Jennifer Lee,jennifer.lee772@example.com,Consumer,REG-07,2024-01-31
+CUST-1175,Karen Young,karen.young997@example.com,Consumer,REG-06,2023-04-13
+CUST-1176,Neha Miller,neha.miller548@example.com,Small Business,REG-01,2023-05-28
+CUST-1177,Ananya Meyer,ananya.meyer680@example.com,Small Business,REG-02,2024-04-25
+CUST-1178,Kimberly Perez,kimberly.perez648@example.com,Corporate,REG-02,2023-12-03
+CUST-1179,Leon Harris,leon.harris987@example.com,Consumer,REG-08,2024-07-08
+CUST-1180,Robert Flores,robert.flores80@example.com,Consumer,REG-05,2023-08-21
+CUST-1181,Barbara Ramirez,barbara.ramirez110@example.com,Corporate,REG-02,2024-03-30
+CUST-1182,Nancy Gupta,nancy.gupta316@example.com,Small Business,REG-01,2023-11-29
+CUST-1183,Linda Jackson,linda.jackson377@example.com,Consumer,REG-03,2023-09-08
+CUST-1184,Lea Clark,lea.clark589@example.com,Corporate,REG-03,2023-06-24
+CUST-1185,Matthew Garcia,matthew.garcia634@example.com,Small Business,REG-04,2024-05-24
+CUST-1186,Charles Anderson,charles.anderson482@example.com,Corporate,REG-08,2023-09-19
+CUST-1187,Mary Becker,mary.becker833@example.com,Consumer,REG-05,2024-11-24
+CUST-1188,Mia Hernandez,mia.hernandez85@example.com,Consumer,REG-06,2024-08-24
+CUST-1189,Kenneth Sharma,kenneth.sharma995@example.com,Consumer,REG-05,2024-04-12
+CUST-1190,Kenneth Gonzalez,kenneth.gonzalez403@example.com,Small Business,REG-02,2023-08-31
+CUST-1191,Ronald Torres,ronald.torres377@example.com,Corporate,REG-05,2023-01-23
+CUST-1192,Priya Moore,priya.moore18@example.com,Corporate,REG-01,2024-09-12
+CUST-1193,Emma Fischer,emma.fischer935@example.com,Small Business,REG-04,2024-09-13
+CUST-1194,Dorothy Anderson,dorothy.anderson661@example.com,Consumer,REG-05,2024-11-25
+CUST-1195,Sarah Sharma,sarah.sharma109@example.com,Small Business,REG-01,2023-11-13
+CUST-1196,Neha Williams,neha.williams603@example.com,Consumer,REG-03,2023-04-03
+CUST-1197,Donna Lee,donna.lee775@example.com,Consumer,REG-04,2023-05-16
+CUST-1198,Mia Wagner,mia.wagner384@example.com,Corporate,REG-05,2023-06-18
+CUST-1199,Paul Schulz,paul.schulz854@example.com,Small Business,REG-05,2023-12-13
+CUST-1200,Joseph Robinson,joseph.robinson996@example.com,Consumer,REG-04,2024-11-23
+CUST-1201,Priya Weber,priya.weber833@example.com,Corporate,REG-02,2024-02-09
+CUST-1202,Mary Taylor,mary.taylor559@example.com,Consumer,REG-06,2024-11-19
+CUST-1203,Kimberly Nguyen,kimberly.nguyen400@example.com,Corporate,REG-06,2023-04-21
+CUST-1204,Sandra Walker,sandra.walker35@example.com,Corporate,REG-06,2024-09-16
+CUST-1205,Donald Verma,donald.verma74@example.com,Corporate,REG-08,2023-11-06
+CUST-1206,Ananya Davis,ananya.davis153@example.com,Consumer,REG-01,2023-11-08
+CUST-1207,Emma Davis,emma.davis109@example.com,Consumer,REG-03,2024-02-02
+CUST-1208,Kavita White,kavita.white696@example.com,Small Business,REG-07,2024-08-24
+CUST-1209,Karen Wagner,karen.wagner434@example.com,Corporate,REG-08,2024-09-22
+CUST-1210,Ananya Moore,ananya.moore43@example.com,Corporate,REG-04,2024-03-30
+CUST-1211,Neha Thomas,neha.thomas885@example.com,Consumer,REG-06,2024-07-11
+CUST-1212,Dorothy Brown,dorothy.brown417@example.com,Consumer,REG-02,2024-04-10
+CUST-1213,Barbara Patel,barbara.patel227@example.com,Corporate,REG-01,2023-02-21
+CUST-1214,Brian Thomas,brian.thomas138@example.com,Corporate,REG-04,2023-03-12
+CUST-1215,Mark Nguyen,mark.nguyen231@example.com,Corporate,REG-04,2023-12-03
+CUST-1216,Charles Müller,charles.müller932@example.com,Corporate,REG-05,2023-05-29
+CUST-1217,Thomas Wright,thomas.wright266@example.com,Corporate,REG-02,2024-11-07
+CUST-1218,Patricia Rodriguez,patricia.rodriguez25@example.com,Consumer,REG-04,2024-08-25
+CUST-1219,Carol Johnson,carol.johnson188@example.com,Consumer,REG-03,2024-03-07
+CUST-1220,Lea Davis,lea.davis773@example.com,Consumer,REG-08,2024-01-06
+CUST-1221,Sophie Nguyen,sophie.nguyen121@example.com,Consumer,REG-04,2024-09-21
+CUST-1222,Jennifer Reddy,jennifer.reddy812@example.com,Small Business,REG-05,2024-04-14
+CUST-1223,Patricia Brown,patricia.brown500@example.com,Small Business,REG-07,2023-04-21
+CUST-1224,Felix Singh,felix.singh941@example.com,Consumer,REG-02,2023-11-26
+CUST-1225,Charles Jones,charles.jones139@example.com,Consumer,REG-06,2024-01-26
+CUST-1226,Lea Jackson,lea.jackson474@example.com,Consumer,REG-07,2023-04-12
+CUST-1227,Joseph Weber,joseph.weber680@example.com,Corporate,REG-04,2024-03-16
+CUST-1228,Arjun Wagner,arjun.wagner243@example.com,Consumer,REG-08,2024-02-13
+CUST-1229,Rohan Reddy,rohan.reddy107@example.com,Consumer,REG-06,2024-11-12
+CUST-1230,Paul White,paul.white986@example.com,Consumer,REG-08,2023-03-10
+CUST-1231,Barbara Fischer,barbara.fischer97@example.com,Consumer,REG-02,2024-01-17
+CUST-1232,Thomas Scott,thomas.scott71@example.com,Corporate,REG-06,2024-11-17
+CUST-1233,Jessica Clark,jessica.clark372@example.com,Small Business,REG-07,2023-02-22
+CUST-1234,Joshua Hill,joshua.hill329@example.com,Consumer,REG-04,2023-06-08
+CUST-1235,Chloe Anderson,chloe.anderson877@example.com,Consumer,REG-06,2023-04-28
+CUST-1236,Emily Torres,emily.torres241@example.com,Corporate,REG-01,2024-09-15
+CUST-1237,Andrew Johnson,andrew.johnson194@example.com,Consumer,REG-05,2023-12-14
+CUST-1238,George Smith,george.smith195@example.com,Small Business,REG-07,2023-03-13
+CUST-1239,Charles Nair,charles.nair658@example.com,Small Business,REG-02,2024-06-27
+CUST-1240,Margaret Harris,margaret.harris439@example.com,Consumer,REG-03,2024-01-14
+CUST-1241,Michelle Reddy,michelle.reddy342@example.com,Corporate,REG-02,2023-02-23
+CUST-1242,Karen Hernandez,karen.hernandez782@example.com,Corporate,REG-02,2023-10-06
+CUST-1243,Neha Patel,neha.patel444@example.com,Consumer,REG-08,2024-02-29
+CUST-1244,Andrew Wilson,andrew.wilson783@example.com,Consumer,REG-06,2024-03-16
+CUST-1245,Joseph Jackson,joseph.jackson704@example.com,Corporate,REG-08,2024-06-23
+CUST-1246,Michelle Williams,michelle.williams235@example.com,Consumer,REG-01,2023-01-08
+CUST-1247,Mark Martin,mark.martin978@example.com,Consumer,REG-03,2023-09-19
+CUST-1248,Donna Lee,donna.lee132@example.com,Consumer,REG-07,2023-06-29
+CUST-1249,Thomas Harris,thomas.harris555@example.com,Corporate,REG-06,2023-03-15
+CUST-1250,Priya Meyer,priya.meyer769@example.com,Consumer,REG-01,2024-04-15
+CUST-1251,Elizabeth Meyer,elizabeth.meyer330@example.com,Corporate,REG-07,2024-10-17
+CUST-1252,Rohan Jackson,rohan.jackson127@example.com,Consumer,REG-06,2023-06-25
+CUST-1253,Kavita Fischer,kavita.fischer716@example.com,Small Business,REG-02,2024-03-23
+CUST-1254,Susan Thomas,susan.thomas456@example.com,Corporate,REG-02,2024-02-10
+CUST-1255,Michelle Nair,michelle.nair357@example.com,Consumer,REG-03,2023-03-20
+CUST-1256,Sophie Sharma,sophie.sharma126@example.com,Corporate,REG-04,2023-12-24
+CUST-1257,George Reddy,george.reddy991@example.com,Corporate,REG-03,2023-08-30
+CUST-1258,Susan Martinez,susan.martinez272@example.com,Consumer,REG-03,2024-11-02
+CUST-1259,Elizabeth Lopez,elizabeth.lopez984@example.com,Corporate,REG-08,2024-04-20
+CUST-1260,Arjun Mehta,arjun.mehta956@example.com,Small Business,REG-06,2024-10-04
+CUST-1261,Kevin Martinez,kevin.martinez460@example.com,Consumer,REG-08,2024-10-08
+CUST-1262,Kenneth Müller,kenneth.müller291@example.com,Corporate,REG-06,2024-06-03
+CUST-1263,Elizabeth Martin,elizabeth.martin482@example.com,Consumer,REG-01,2024-01-13
+CUST-1264,Joshua Jones,joshua.jones670@example.com,Small Business,REG-02,2024-09-21
+CUST-1265,Maximilian Harris,maximilian.harris483@example.com,Corporate,REG-01,2024-04-05
+CUST-1266,Anthony Lee,anthony.lee629@example.com,Consumer,REG-03,2023-03-05
+CUST-1267,Arjun Miller,arjun.miller840@example.com,Small Business,REG-06,2023-03-28
+CUST-1268,Maximilian Verma,maximilian.verma186@example.com,Consumer,REG-08,2024-03-25
+CUST-1269,Lea King,lea.king634@example.com,Consumer,REG-06,2023-10-17
+CUST-1270,Deborah Clark,deborah.clark803@example.com,Consumer,REG-01,2024-10-08
+CUST-1271,Brian Jones,brian.jones347@example.com,Consumer,REG-07,2023-10-18
+CUST-1272,Paul Reddy,paul.reddy882@example.com,Corporate,REG-03,2023-12-08
+CUST-1273,David Nguyen,david.nguyen689@example.com,Consumer,REG-06,2023-11-14
+CUST-1274,Priya Rodriguez,priya.rodriguez619@example.com,Corporate,REG-02,2023-11-14
+CUST-1275,Ronald Verma,ronald.verma820@example.com,Consumer,REG-03,2024-11-17
+CUST-1276,Lea Garcia,lea.garcia671@example.com,Corporate,REG-06,2023-01-19
+CUST-1277,Edward Martin,edward.martin194@example.com,Small Business,REG-06,2024-05-12
+CUST-1278,Anthony Anderson,anthony.anderson150@example.com,Consumer,REG-05,2023-04-14
+CUST-1279,Maximilian Kapoor,maximilian.kapoor562@example.com,Corporate,REG-01,2024-11-08
+CUST-1280,Amanda Wagner,amanda.wagner794@example.com,Corporate,REG-07,2023-06-07
+CUST-1281,Daniel Lopez,daniel.lopez861@example.com,Corporate,REG-03,2024-03-24
+CUST-1282,Jennifer Clark,jennifer.clark383@example.com,Corporate,REG-04,2024-03-30
+CUST-1283,Joshua Rao,joshua.rao776@example.com,Corporate,REG-04,2024-06-30
+CUST-1284,Steven Martin,steven.martin998@example.com,Corporate,REG-08,2023-07-18
+CUST-1285,Melissa Mehta,melissa.mehta979@example.com,Corporate,REG-08,2024-04-17
+CUST-1286,Joshua Kapoor,joshua.kapoor401@example.com,Consumer,REG-07,2023-06-15
+CUST-1287,Betty Schmidt,betty.schmidt629@example.com,Consumer,REG-05,2023-02-23
+CUST-1288,Chloe Meyer,chloe.meyer390@example.com,Corporate,REG-02,2024-06-12
+CUST-1289,Jessica Jackson,jessica.jackson95@example.com,Corporate,REG-05,2024-04-05
+CUST-1290,Sophie Martinez,sophie.martinez860@example.com,Consumer,REG-04,2024-04-06
+CUST-1291,George Hoffmann,george.hoffmann37@example.com,Consumer,REG-07,2024-05-29
+CUST-1292,Melissa Thomas,melissa.thomas405@example.com,Small Business,REG-06,2023-08-18
+CUST-1293,Patricia Lee,patricia.lee963@example.com,Consumer,REG-06,2023-05-30
+CUST-1294,Sarah Williams,sarah.williams303@example.com,Small Business,REG-08,2023-05-23
+CUST-1295,Lucas Lewis,lucas.lewis640@example.com,Consumer,REG-02,2023-01-20
+CUST-1296,Paul Wilson,paul.wilson865@example.com,Consumer,REG-07,2023-04-24
+CUST-1297,Joshua Thomas,joshua.thomas318@example.com,Consumer,REG-04,2024-03-05
+CUST-1298,Kavita Jones,kavita.jones123@example.com,Corporate,REG-08,2024-09-03
+CUST-1299,Leon Johnson,leon.johnson657@example.com,Consumer,REG-04,2023-05-28
+CUST-1300,Donna Ramirez,donna.ramirez11@example.com,Corporate,REG-04,2024-08-07
+CUST-1301,Rohan Lopez,rohan.lopez690@example.com,Corporate,REG-06,2023-03-11
+CUST-1302,Lea Wright,lea.wright529@example.com,Corporate,REG-01,2024-02-04
+CUST-1303,Lucas Williams,lucas.williams660@example.com,Consumer,REG-06,2023-09-17
+CUST-1304,John Thompson,john.thompson817@example.com,Consumer,REG-04,2024-11-03
+CUST-1305,Susan Kapoor,susan.kapoor605@example.com,Corporate,REG-06,2023-05-17
+CUST-1306,Jennifer Thompson,jennifer.thompson569@example.com,Consumer,REG-03,2024-04-20
+CUST-1307,Chloe Sharma,chloe.sharma196@example.com,Corporate,REG-02,2024-04-13
+CUST-1308,Robert Jackson,robert.jackson216@example.com,Consumer,REG-04,2023-02-12
+CUST-1309,Kevin Hoffmann,kevin.hoffmann327@example.com,Consumer,REG-08,2023-09-17
+CUST-1310,Robert Rao,robert.rao672@example.com,Consumer,REG-06,2023-02-18
+CUST-1311,Brian Moore,brian.moore137@example.com,Corporate,REG-07,2024-02-14
+CUST-1312,Neha Becker,neha.becker989@example.com,Consumer,REG-03,2024-05-23
+CUST-1313,Emma White,emma.white956@example.com,Corporate,REG-05,2023-03-26
+CUST-1314,Sneha Garcia,sneha.garcia450@example.com,Corporate,REG-03,2024-07-12
+CUST-1315,Donna Lee,donna.lee115@example.com,Consumer,REG-05,2023-11-10
+CUST-1316,Arjun Hill,arjun.hill744@example.com,Consumer,REG-08,2023-12-26
+CUST-1317,Arjun Williams,arjun.williams754@example.com,Small Business,REG-06,2024-09-21
+CUST-1318,Vikram Moore,vikram.moore664@example.com,Small Business,REG-01,2023-03-18
+CUST-1319,Rahul White,rahul.white535@example.com,Corporate,REG-03,2023-02-01
+CUST-1320,Charles Weber,charles.weber632@example.com,Corporate,REG-08,2023-02-05
+CUST-1321,Thomas Jones,thomas.jones251@example.com,Corporate,REG-06,2024-01-06
+CUST-1322,Deborah Torres,deborah.torres43@example.com,Corporate,REG-08,2024-01-15
+CUST-1323,Melissa Lewis,melissa.lewis791@example.com,Consumer,REG-03,2024-06-26
+CUST-1324,Edward Sanchez,edward.sanchez331@example.com,Corporate,REG-04,2023-04-27
+CUST-1325,Patricia Nair,patricia.nair200@example.com,Consumer,REG-07,2024-07-29
+CUST-1326,Jessica Taylor,jessica.taylor803@example.com,Consumer,REG-08,2023-08-08
+CUST-1327,Joshua Gupta,joshua.gupta948@example.com,Small Business,REG-04,2023-05-06
+CUST-1328,Sarah Weber,sarah.weber85@example.com,Consumer,REG-08,2023-03-31
+CUST-1329,Kevin Patel,kevin.patel365@example.com,Corporate,REG-05,2023-11-04
+CUST-1330,Daniel Singh,daniel.singh736@example.com,Small Business,REG-03,2024-01-06
+CUST-1331,Sophie Anderson,sophie.anderson134@example.com,Small Business,REG-03,2023-08-31
+CUST-1332,Emma Johnson,emma.johnson379@example.com,Corporate,REG-06,2024-04-23
+CUST-1333,Thomas Flores,thomas.flores915@example.com,Consumer,REG-05,2024-02-12
+CUST-1334,Chloe King,chloe.king430@example.com,Corporate,REG-02,2023-05-09
+CUST-1335,Kevin Verma,kevin.verma85@example.com,Consumer,REG-06,2023-05-12
+CUST-1336,Lisa Kapoor,lisa.kapoor999@example.com,Consumer,REG-01,2023-05-08
+CUST-1337,Alexander Martinez,alexander.martinez321@example.com,Consumer,REG-06,2023-08-19
+CUST-1338,George King,george.king926@example.com,Consumer,REG-02,2023-09-14
+CUST-1339,Betty Sharma,betty.sharma989@example.com,Corporate,REG-03,2024-10-02
+CUST-1340,Kenneth Flores,kenneth.flores556@example.com,Consumer,REG-03,2024-08-29
+CUST-1341,Karen Hernandez,karen.hernandez684@example.com,Corporate,REG-06,2024-07-31
+CUST-1342,Jennifer Schneider,jennifer.schneider894@example.com,Consumer,REG-01,2024-10-18
+CUST-1343,Kimberly Verma,kimberly.verma225@example.com,Corporate,REG-07,2024-09-24
+CUST-1344,Patricia Young,patricia.young920@example.com,Corporate,REG-05,2024-10-19
+CUST-1345,Kenneth Walker,kenneth.walker260@example.com,Corporate,REG-07,2023-11-01
+CUST-1346,Kavita Jones,kavita.jones715@example.com,Consumer,REG-08,2024-03-01
+CUST-1347,Chloe Robinson,chloe.robinson218@example.com,Consumer,REG-03,2023-11-17
+CUST-1348,Kevin Reddy,kevin.reddy891@example.com,Consumer,REG-07,2023-05-14
+CUST-1349,Melissa Allen,melissa.allen585@example.com,Consumer,REG-04,2024-04-22
+CUST-1350,Jessica Moore,jessica.moore470@example.com,Consumer,REG-02,2023-02-21
+CUST-1351,Donna Harris,donna.harris894@example.com,Corporate,REG-04,2023-06-13
+CUST-1352,Carol Hoffmann,carol.hoffmann601@example.com,Corporate,REG-04,2023-06-13
+CUST-1353,Emma Allen,emma.allen488@example.com,Consumer,REG-05,2024-05-24
+CUST-1354,John Garcia,john.garcia977@example.com,Consumer,REG-08,2023-09-04
+CUST-1355,Margaret Nguyen,margaret.nguyen371@example.com,Consumer,REG-05,2024-05-21
+CUST-1356,Lucas Jackson,lucas.jackson559@example.com,Consumer,REG-02,2024-03-17
+CUST-1357,Sarah Wagner,sarah.wagner280@example.com,Corporate,REG-07,2024-01-10
+CUST-1358,Jennifer Sanchez,jennifer.sanchez62@example.com,Corporate,REG-04,2024-01-07
+CUST-1359,Joshua Jones,joshua.jones405@example.com,Consumer,REG-05,2024-09-30
+CUST-1360,Jessica Rodriguez,jessica.rodriguez109@example.com,Consumer,REG-06,2024-07-25
+CUST-1361,Edward Rao,edward.rao157@example.com,Consumer,REG-07,2024-05-27
+CUST-1362,Jennifer Williams,jennifer.williams49@example.com,Consumer,REG-06,2024-04-30
+CUST-1363,Alexander Robinson,alexander.robinson162@example.com,Corporate,REG-03,2023-12-02
+CUST-1364,Kevin Hernandez,kevin.hernandez412@example.com,Small Business,REG-05,2024-08-30
+CUST-1365,Amanda Allen,amanda.allen858@example.com,Consumer,REG-08,2024-07-30
+CUST-1366,Kenneth Walker,kenneth.walker845@example.com,Consumer,REG-06,2024-11-20
+CUST-1367,Joseph Clark,joseph.clark607@example.com,Consumer,REG-01,2024-09-03
+CUST-1368,Lucas Taylor,lucas.taylor681@example.com,Corporate,REG-04,2023-02-22
+CUST-1369,Chloe Hernandez,chloe.hernandez546@example.com,Corporate,REG-07,2023-06-01
+CUST-1370,Ashley Williams,ashley.williams596@example.com,Small Business,REG-02,2023-07-15
+CUST-1371,John Lewis,john.lewis331@example.com,Consumer,REG-07,2023-07-28
+CUST-1372,Ananya Allen,ananya.allen803@example.com,Corporate,REG-08,2023-03-05
+CUST-1373,Sarah King,sarah.king222@example.com,Corporate,REG-08,2024-06-22
+CUST-1374,Ronald Lee,ronald.lee989@example.com,Consumer,REG-06,2024-07-13
+CUST-1375,Dorothy Mehta,dorothy.mehta800@example.com,Small Business,REG-05,2024-09-16
+CUST-1376,Chloe Gonzalez,chloe.gonzalez990@example.com,Consumer,REG-05,2023-08-19
+CUST-1377,Kenneth Kapoor,kenneth.kapoor305@example.com,Corporate,REG-08,2023-11-21
+CUST-1378,Chloe Thompson,chloe.thompson583@example.com,Small Business,REG-05,2023-10-22
+CUST-1379,Jessica Torres,jessica.torres702@example.com,Corporate,REG-07,2023-12-20
+CUST-1380,Charles Jackson,charles.jackson53@example.com,Consumer,REG-02,2023-12-21
+CUST-1381,Neha Verma,neha.verma272@example.com,Corporate,REG-04,2023-07-26
+CUST-1382,Leon Moore,leon.moore965@example.com,Corporate,REG-05,2023-05-21
+CUST-1383,Susan Flores,susan.flores768@example.com,Corporate,REG-04,2023-02-21
+CUST-1384,Lea Anderson,lea.anderson663@example.com,Consumer,REG-02,2024-02-28
+CUST-1385,Brian Singh,brian.singh493@example.com,Consumer,REG-03,2023-01-06
+CUST-1386,Daniel Clark,daniel.clark678@example.com,Small Business,REG-08,2024-05-03
+CUST-1387,Betty Rao,betty.rao997@example.com,Consumer,REG-05,2024-10-23
+CUST-1388,Linda Schulz,linda.schulz797@example.com,Consumer,REG-04,2024-07-01
+CUST-1389,Robert Schulz,robert.schulz953@example.com,Consumer,REG-03,2023-02-07
+CUST-1390,Priya Müller,priya.müller517@example.com,Consumer,REG-05,2023-02-08
+CUST-1391,Mary Martin,mary.martin591@example.com,Corporate,REG-06,2023-10-19
+CUST-1392,Kavita Verma,kavita.verma566@example.com,Corporate,REG-03,2024-05-31
+CUST-1393,Aditya Moore,aditya.moore207@example.com,Corporate,REG-06,2023-06-16
+CUST-1394,Kavita Verma,kavita.verma273@example.com,Corporate,REG-01,2023-12-12
+CUST-1395,Donna Torres,donna.torres700@example.com,Corporate,REG-03,2024-09-17
+CUST-1396,Rahul Schneider,rahul.schneider447@example.com,Consumer,REG-02,2024-02-15
+CUST-1397,Richard Lopez,richard.lopez153@example.com,Consumer,REG-04,2023-01-07
+CUST-1398,Kimberly Harris,kimberly.harris251@example.com,Consumer,REG-05,2023-12-04
+CUST-1399,Kenneth Nguyen,kenneth.nguyen750@example.com,Corporate,REG-05,2024-10-31
+CUST-1400,Edward Gupta,edward.gupta251@example.com,Consumer,REG-02,2024-04-21
+CUST-1401,Michelle Hernandez,michelle.hernandez425@example.com,Corporate,REG-05,2023-05-01
+CUST-1402,Donna White,donna.white639@example.com,Consumer,REG-03,2024-05-04
+CUST-1403,Karen Robinson,karen.robinson775@example.com,Small Business,REG-06,2024-03-01
+CUST-1404,Lucas Rao,lucas.rao560@example.com,Corporate,REG-04,2023-09-11
+CUST-1405,David King,david.king467@example.com,Corporate,REG-06,2023-03-21
+CUST-1406,Joseph Brown,joseph.brown858@example.com,Corporate,REG-04,2024-08-09
+CUST-1407,Leon Martinez,leon.martinez178@example.com,Consumer,REG-08,2023-04-30
+CUST-1408,Mark Singh,mark.singh607@example.com,Consumer,REG-08,2023-02-26
+CUST-1409,Kavita Rodriguez,kavita.rodriguez535@example.com,Consumer,REG-01,2024-07-26
+CUST-1410,Aditya Mehta,aditya.mehta836@example.com,Consumer,REG-01,2024-02-10
+CUST-1411,Paul Schneider,paul.schneider13@example.com,Corporate,REG-02,2023-02-16
+CUST-1412,Sneha Thompson,sneha.thompson727@example.com,Consumer,REG-01,2023-03-12
+CUST-1413,Lucas Williams,lucas.williams303@example.com,Consumer,REG-03,2024-10-18
+CUST-1414,Rohan White,rohan.white922@example.com,Consumer,REG-07,2024-01-20
+CUST-1415,David Mehta,david.mehta997@example.com,Corporate,REG-03,2024-10-31
+CUST-1416,George Davis,george.davis192@example.com,Small Business,REG-07,2024-06-25
+CUST-1417,Thomas Reddy,thomas.reddy238@example.com,Corporate,REG-01,2023-11-02
+CUST-1418,Aditya Mehta,aditya.mehta746@example.com,Corporate,REG-07,2023-08-24
+CUST-1419,Ashley Robinson,ashley.robinson364@example.com,Consumer,REG-04,2023-04-26
+CUST-1420,Robert Schmidt,robert.schmidt686@example.com,Consumer,REG-01,2023-09-04
+CUST-1421,Mark Jones,mark.jones113@example.com,Corporate,REG-08,2024-09-04
+CUST-1422,Michael Thomas,michael.thomas768@example.com,Consumer,REG-08,2023-08-28
+CUST-1423,Mia Wilson,mia.wilson782@example.com,Small Business,REG-01,2023-05-24
+CUST-1424,Maximilian Jackson,maximilian.jackson249@example.com,Corporate,REG-06,2024-08-14
+CUST-1425,Carol Thomas,carol.thomas319@example.com,Small Business,REG-04,2024-02-28
+CUST-1426,Kenneth Moore,kenneth.moore72@example.com,Corporate,REG-03,2024-10-03
+CUST-1427,Sneha Scott,sneha.scott517@example.com,Consumer,REG-06,2024-10-20
+CUST-1428,Ronald Müller,ronald.müller547@example.com,Consumer,REG-07,2024-02-23
+CUST-1429,Karen Martin,karen.martin395@example.com,Consumer,REG-08,2023-09-04
+CUST-1430,Donald Martin,donald.martin888@example.com,Corporate,REG-08,2023-03-01
+CUST-1431,Ananya Clark,ananya.clark580@example.com,Corporate,REG-07,2023-09-06
+CUST-1432,Paul Wilson,paul.wilson348@example.com,Corporate,REG-08,2024-01-15
+CUST-1433,Barbara Wright,barbara.wright751@example.com,Corporate,REG-01,2023-10-02
+CUST-1434,Ronald Mehta,ronald.mehta629@example.com,Corporate,REG-02,2023-07-12
+CUST-1435,Margaret Walker,margaret.walker223@example.com,Small Business,REG-06,2023-11-07
+CUST-1436,Mary Wilson,mary.wilson969@example.com,Consumer,REG-02,2024-05-05
+CUST-1437,Ashley Gupta,ashley.gupta628@example.com,Corporate,REG-07,2023-09-03
+CUST-1438,Carol Kapoor,carol.kapoor299@example.com,Consumer,REG-06,2023-11-12
+CUST-1439,Kimberly White,kimberly.white535@example.com,Small Business,REG-08,2023-04-11
+CUST-1440,Lucas Rao,lucas.rao869@example.com,Consumer,REG-04,2024-01-15
+CUST-1441,Kevin Clark,kevin.clark56@example.com,Corporate,REG-04,2023-05-30
+CUST-1442,John Taylor,john.taylor576@example.com,Small Business,REG-07,2023-10-30
+CUST-1443,Karen Gonzalez,karen.gonzalez347@example.com,Consumer,REG-04,2024-05-26
+CUST-1444,Amanda Taylor,amanda.taylor791@example.com,Corporate,REG-08,2024-04-16
+CUST-1445,Nancy Reddy,nancy.reddy824@example.com,Consumer,REG-03,2024-07-13
+CUST-1446,Felix Lopez,felix.lopez948@example.com,Small Business,REG-01,2024-06-20
+CUST-1447,Robert Fischer,robert.fischer877@example.com,Consumer,REG-01,2023-01-07
+CUST-1448,Ananya Rodriguez,ananya.rodriguez872@example.com,Corporate,REG-02,2023-06-04
+CUST-1449,Mary Wilson,mary.wilson527@example.com,Consumer,REG-01,2024-09-24
+CUST-1450,Chloe Patel,chloe.patel509@example.com,Consumer,REG-07,2023-01-13
+CUST-1451,John King,john.king749@example.com,Consumer,REG-05,2023-01-18
+CUST-1452,Maximilian Schneider,maximilian.schneider724@example.com,Corporate,REG-03,2023-04-20
+CUST-1453,Richard King,richard.king162@example.com,Consumer,REG-05,2023-12-29
+CUST-1454,Andrew Müller,andrew.müller416@example.com,Consumer,REG-07,2024-04-15
+CUST-1455,Ashley Gupta,ashley.gupta241@example.com,Consumer,REG-02,2024-10-31
+CUST-1456,Robert Garcia,robert.garcia425@example.com,Consumer,REG-08,2023-02-27
+CUST-1457,Mary Gupta,mary.gupta185@example.com,Consumer,REG-07,2024-10-22
+CUST-1458,Brian Torres,brian.torres888@example.com,Small Business,REG-01,2023-08-24
+CUST-1459,Margaret Becker,margaret.becker898@example.com,Corporate,REG-08,2023-10-05
+CUST-1460,Jennifer Hoffmann,jennifer.hoffmann86@example.com,Corporate,REG-05,2024-07-10
+CUST-1461,Robert Lopez,robert.lopez961@example.com,Small Business,REG-01,2023-08-01
+CUST-1462,Charles Rao,charles.rao850@example.com,Corporate,REG-07,2023-03-20
+CUST-1463,Kenneth Hernandez,kenneth.hernandez587@example.com,Consumer,REG-07,2024-11-24
+CUST-1464,Mia Perez,mia.perez403@example.com,Corporate,REG-03,2023-03-22
+CUST-1465,Maximilian Nair,maximilian.nair364@example.com,Consumer,REG-07,2023-08-26
+CUST-1466,Elizabeth Perez,elizabeth.perez629@example.com,Corporate,REG-07,2023-12-01
+CUST-1467,Patricia Sharma,patricia.sharma289@example.com,Corporate,REG-08,2024-05-17
+CUST-1468,Sandra Thompson,sandra.thompson576@example.com,Small Business,REG-07,2023-07-10
+CUST-1469,Ronald Garcia,ronald.garcia800@example.com,Corporate,REG-04,2023-03-17
+CUST-1470,David Moore,david.moore167@example.com,Consumer,REG-03,2024-02-03
+CUST-1471,Kevin White,kevin.white119@example.com,Consumer,REG-05,2024-03-31
+CUST-1472,Edward Rao,edward.rao286@example.com,Consumer,REG-02,2023-07-11
+CUST-1473,Vikram Lewis,vikram.lewis580@example.com,Corporate,REG-07,2023-04-16
+CUST-1474,Patricia Garcia,patricia.garcia372@example.com,Corporate,REG-06,2024-01-30
+CUST-1475,Mary Jackson,mary.jackson433@example.com,Consumer,REG-02,2024-07-26
+CUST-1476,Ashley Torres,ashley.torres543@example.com,Consumer,REG-07,2023-06-23
+CUST-1477,Sarah Moore,sarah.moore318@example.com,Consumer,REG-03,2023-03-06
+CUST-1478,Nancy Ramirez,nancy.ramirez292@example.com,Consumer,REG-08,2023-03-20
+CUST-1479,Edward Taylor,edward.taylor976@example.com,Consumer,REG-08,2024-08-31
+CUST-1480,Betty Robinson,betty.robinson119@example.com,Consumer,REG-01,2024-02-10
+CUST-1481,Brian Fischer,brian.fischer645@example.com,Consumer,REG-06,2024-03-26
+CUST-1482,Brian Ramirez,brian.ramirez845@example.com,Corporate,REG-03,2023-11-04
+CUST-1483,Carol Hill,carol.hill980@example.com,Corporate,REG-08,2023-11-18
+CUST-1484,Matthew Sanchez,matthew.sanchez336@example.com,Consumer,REG-08,2024-08-12
+CUST-1485,Ashley Lee,ashley.lee395@example.com,Consumer,REG-07,2024-01-09
+CUST-1486,Joseph Hoffmann,joseph.hoffmann587@example.com,Consumer,REG-03,2024-11-29
+CUST-1487,Patricia Reddy,patricia.reddy482@example.com,Small Business,REG-04,2024-03-24
+CUST-1488,Donna Fischer,donna.fischer719@example.com,Consumer,REG-07,2024-11-20
+CUST-1489,Emma Rodriguez,emma.rodriguez658@example.com,Consumer,REG-05,2024-11-05
+CUST-1490,Karen Singh,karen.singh443@example.com,Corporate,REG-02,2024-04-04
+CUST-1491,Chloe Nguyen,chloe.nguyen420@example.com,Corporate,REG-07,2024-07-10
+CUST-1492,Robert Müller,robert.müller378@example.com,Corporate,REG-02,2023-04-22
+CUST-1493,Ashley Patel,ashley.patel690@example.com,Consumer,REG-01,2024-07-30
+CUST-1494,Rahul Rao,rahul.rao349@example.com,Small Business,REG-07,2023-04-19
+CUST-1495,Mary Miller,mary.miller274@example.com,Consumer,REG-04,2024-04-01
+CUST-1496,Melissa Sanchez,melissa.sanchez484@example.com,Corporate,REG-03,2023-12-20
+CUST-1497,Patricia Walker,patricia.walker117@example.com,Consumer,REG-02,2023-04-29
+CUST-1498,Charles Thompson,charles.thompson329@example.com,Consumer,REG-04,2024-06-17
+CUST-1499,Chloe Thompson,chloe.thompson497@example.com,Consumer,REG-08,2023-11-23
+CUST-1500,William Martin,william.martin55@example.com,Corporate,REG-02,2023-01-24
+CUST-1501,Amanda Verma,amanda.verma121@example.com,Corporate,REG-03,2023-09-07
+CUST-1502,Alexander Lopez,alexander.lopez575@example.com,Consumer,REG-07,2024-04-18
+CUST-1503,Sandra Schmidt,sandra.schmidt424@example.com,Corporate,REG-03,2024-10-17
+CUST-1504,Vikram Sanchez,vikram.sanchez39@example.com,Corporate,REG-04,2024-04-05
+CUST-1505,Sneha Harris,sneha.harris14@example.com,Corporate,REG-04,2023-10-13
+CUST-1506,William Torres,william.torres114@example.com,Corporate,REG-03,2024-01-10
+CUST-1507,Carol Gonzalez,carol.gonzalez478@example.com,Consumer,REG-08,2024-06-24
+CUST-1508,Kevin Hill,kevin.hill407@example.com,Corporate,REG-02,2023-12-23
+CUST-1509,Dorothy Weber,dorothy.weber478@example.com,Corporate,REG-05,2024-09-21
+CUST-1510,David Mehta,david.mehta147@example.com,Consumer,REG-04,2023-11-09
+CUST-1511,Joseph Lopez,joseph.lopez392@example.com,Corporate,REG-07,2024-03-04
+CUST-1512,Sarah Torres,sarah.torres402@example.com,Consumer,REG-08,2024-10-12
+CUST-1513,Leon Gupta,leon.gupta951@example.com,Corporate,REG-03,2024-07-22
+CUST-1514,Nancy Young,nancy.young305@example.com,Consumer,REG-06,2024-04-06
+CUST-1515,Michael Meyer,michael.meyer377@example.com,Small Business,REG-08,2023-05-20
+CUST-1516,Anthony Schneider,anthony.schneider403@example.com,Small Business,REG-08,2024-02-23
+CUST-1517,Felix Clark,felix.clark737@example.com,Corporate,REG-08,2023-06-21
+CUST-1518,David Torres,david.torres41@example.com,Corporate,REG-04,2023-10-27
+CUST-1519,Robert Moore,robert.moore240@example.com,Corporate,REG-03,2024-04-13
+CUST-1520,Emma Scott,emma.scott533@example.com,Consumer,REG-02,2023-10-02
+CUST-1521,Mia Schneider,mia.schneider385@example.com,Corporate,REG-01,2024-03-27
+CUST-1522,Mia Wilson,mia.wilson445@example.com,Consumer,REG-04,2023-11-01
+CUST-1523,Robert Lewis,robert.lewis279@example.com,Consumer,REG-02,2024-03-25
+CUST-1524,Jessica Kapoor,jessica.kapoor841@example.com,Consumer,REG-06,2024-09-16
+CUST-1525,Sneha Hernandez,sneha.hernandez640@example.com,Consumer,REG-04,2023-07-31
+CUST-1526,Linda Torres,linda.torres369@example.com,Corporate,REG-03,2023-11-28
+CUST-1527,Donna Jackson,donna.jackson596@example.com,Consumer,REG-02,2023-05-19
+CUST-1528,Ananya Schulz,ananya.schulz70@example.com,Small Business,REG-03,2023-05-16
+CUST-1529,Ashley Martinez,ashley.martinez738@example.com,Consumer,REG-04,2024-11-23
+CUST-1530,Priya Young,priya.young155@example.com,Corporate,REG-05,2024-10-04
+CUST-1531,Rohan Harris,rohan.harris472@example.com,Consumer,REG-02,2024-02-17
+CUST-1532,Sophie Nair,sophie.nair294@example.com,Corporate,REG-06,2024-04-10
+CUST-1533,Felix Lee,felix.lee605@example.com,Consumer,REG-02,2024-04-14
+CUST-1534,Dorothy Weber,dorothy.weber74@example.com,Corporate,REG-07,2023-08-12
+CUST-1535,Sneha Schneider,sneha.schneider226@example.com,Consumer,REG-06,2023-10-18
+CUST-1536,Amanda Scott,amanda.scott601@example.com,Consumer,REG-08,2023-12-18
+CUST-1537,Michael Williams,michael.williams111@example.com,Corporate,REG-08,2023-01-17
+CUST-1538,Jessica Hoffmann,jessica.hoffmann888@example.com,Consumer,REG-08,2023-01-01
+CUST-1539,Sneha Gonzalez,sneha.gonzalez715@example.com,Small Business,REG-05,2023-06-12
+CUST-1540,Emily Garcia,emily.garcia680@example.com,Consumer,REG-02,2024-01-16
+CUST-1541,Nancy Brown,nancy.brown415@example.com,Corporate,REG-04,2024-03-15
+CUST-1542,Barbara Singh,barbara.singh107@example.com,Consumer,REG-08,2023-03-21
+CUST-1543,Thomas Nguyen,thomas.nguyen241@example.com,Consumer,REG-08,2023-01-10
+CUST-1544,Mary Gupta,mary.gupta361@example.com,Corporate,REG-07,2023-05-16
+CUST-1545,Chloe Jones,chloe.jones244@example.com,Consumer,REG-02,2023-04-16
+CUST-1546,Kevin White,kevin.white912@example.com,Consumer,REG-07,2023-05-17
+CUST-1547,Charles Jones,charles.jones553@example.com,Corporate,REG-03,2024-03-26
+CUST-1548,George Reddy,george.reddy228@example.com,Corporate,REG-03,2024-02-26
+CUST-1549,Neha Meyer,neha.meyer232@example.com,Consumer,REG-02,2023-05-24
+CUST-1550,Jessica Nguyen,jessica.nguyen757@example.com,Consumer,REG-07,2023-11-19
+CUST-1551,Sarah Thomas,sarah.thomas293@example.com,Corporate,REG-04,2024-07-20
+CUST-1552,Joshua Kapoor,joshua.kapoor973@example.com,Corporate,REG-05,2023-07-30
+CUST-1553,Alexander Hill,alexander.hill531@example.com,Consumer,REG-07,2023-10-30
+CUST-1554,Michael Müller,michael.müller929@example.com,Corporate,REG-04,2024-05-21
+CUST-1555,Deborah Davis,deborah.davis256@example.com,Consumer,REG-02,2024-06-24
+CUST-1556,Mary White,mary.white966@example.com,Consumer,REG-07,2024-08-05
+CUST-1557,Rohan White,rohan.white569@example.com,Corporate,REG-08,2023-03-16
+CUST-1558,John Nguyen,john.nguyen79@example.com,Consumer,REG-04,2023-02-10
+CUST-1559,Linda Müller,linda.müller417@example.com,Consumer,REG-07,2024-03-09
+CUST-1560,Rahul Garcia,rahul.garcia665@example.com,Corporate,REG-03,2023-10-12
+CUST-1561,David Martin,david.martin90@example.com,Consumer,REG-04,2023-06-09
+CUST-1562,Leon Lee,leon.lee410@example.com,Corporate,REG-02,2023-11-14
+CUST-1563,Vikram Reddy,vikram.reddy986@example.com,Small Business,REG-01,2023-09-08
+CUST-1564,Barbara Hoffmann,barbara.hoffmann454@example.com,Consumer,REG-01,2023-11-13
+CUST-1565,Matthew Davis,matthew.davis22@example.com,Corporate,REG-01,2023-06-17
+CUST-1566,Emma Thompson,emma.thompson545@example.com,Consumer,REG-05,2023-06-20
+CUST-1567,Melissa Rodriguez,melissa.rodriguez777@example.com,Corporate,REG-05,2023-05-01
+CUST-1568,Patricia Perez,patricia.perez836@example.com,Consumer,REG-02,2023-09-27
+CUST-1569,Elizabeth Young,elizabeth.young476@example.com,Consumer,REG-01,2024-05-26
+CUST-1570,Nancy White,nancy.white171@example.com,Consumer,REG-02,2024-08-10
+CUST-1571,Joseph Anderson,joseph.anderson768@example.com,Consumer,REG-01,2023-01-13
+CUST-1572,Ashley Williams,ashley.williams493@example.com,Consumer,REG-03,2023-07-03
+CUST-1573,Robert Scott,robert.scott832@example.com,Small Business,REG-07,2023-08-18
+CUST-1574,Carol Thomas,carol.thomas436@example.com,Small Business,REG-06,2023-10-05
+CUST-1575,Elizabeth Torres,elizabeth.torres391@example.com,Consumer,REG-01,2023-07-03
+CUST-1576,Donald Schmidt,donald.schmidt538@example.com,Small Business,REG-07,2023-03-12
+CUST-1577,Aditya Meyer,aditya.meyer299@example.com,Corporate,REG-05,2023-12-02
+CUST-1578,Barbara Scott,barbara.scott477@example.com,Consumer,REG-04,2023-10-26
+CUST-1579,Kenneth Nair,kenneth.nair647@example.com,Consumer,REG-06,2024-08-28
+CUST-1580,Emma Kapoor,emma.kapoor804@example.com,Consumer,REG-04,2023-06-04
+CUST-1581,James Hoffmann,james.hoffmann429@example.com,Consumer,REG-06,2024-10-13
+CUST-1582,Mary Perez,mary.perez11@example.com,Corporate,REG-07,2023-11-11
+CUST-1583,Susan Wilson,susan.wilson552@example.com,Small Business,REG-07,2024-05-18
+CUST-1584,Linda Martinez,linda.martinez738@example.com,Consumer,REG-01,2023-08-26
+CUST-1585,Alexander Clark,alexander.clark727@example.com,Small Business,REG-08,2023-03-28
+CUST-1586,Richard Allen,richard.allen146@example.com,Corporate,REG-07,2023-03-18
+CUST-1587,Linda Ramirez,linda.ramirez688@example.com,Small Business,REG-04,2023-10-26
+CUST-1588,Kimberly Weber,kimberly.weber332@example.com,Small Business,REG-07,2023-12-01
+CUST-1589,Kevin Lewis,kevin.lewis288@example.com,Consumer,REG-04,2023-05-20
+CUST-1590,Susan Martinez,susan.martinez118@example.com,Consumer,REG-08,2023-11-18
+CUST-1591,Ananya Davis,ananya.davis558@example.com,Consumer,REG-04,2024-04-07
+CUST-1592,Michelle Robinson,michelle.robinson281@example.com,Small Business,REG-02,2023-06-11
+CUST-1593,Kenneth Schneider,kenneth.schneider731@example.com,Corporate,REG-01,2023-08-09
+CUST-1594,Carol Martinez,carol.martinez103@example.com,Corporate,REG-06,2024-02-10
+CUST-1595,Sophie Brown,sophie.brown703@example.com,Consumer,REG-03,2023-02-01
+CUST-1596,Rahul Weber,rahul.weber473@example.com,Corporate,REG-04,2023-04-07
+CUST-1597,Aditya Miller,aditya.miller833@example.com,Corporate,REG-02,2023-01-13
+CUST-1598,Linda Fischer,linda.fischer809@example.com,Small Business,REG-03,2023-07-22
+CUST-1599,Rahul White,rahul.white712@example.com,Corporate,REG-02,2024-08-19
+CUST-1600,Kimberly Schulz,kimberly.schulz842@example.com,Consumer,REG-02,2023-07-22

@@ -1,0 +1,21 @@
+product_id,product_name,category,sub_category,unit_cost,unit_price
+PRD-1001,NovaPro Wireless Noise-Cancelling Headphones,Technology,Audio,95.0,249.99
+PRD-1002,UltraView 27-inch 4K Monitor,Technology,Displays,180.0,389.99
+PRD-1003,MechStrike RGB Mechanical Keyboard,Technology,Accessories,42.0,119.5
+PRD-1004,SwiftTab 11-inch Smart Tablet 256GB,Technology,Mobile Devices,275.0,599.0
+PRD-1005,AeroStream Wi-Fi 6 Mesh Router System,Technology,Networking,85.0,199.99
+PRD-1006,Precision Laser Wireless Mouse,Technology,Accessories,18.5,54.99
+PRD-1007,PowerCore 65W GaN Fast Charger,Technology,Power & Cables,14.0,39.99
+PRD-1008,NovaCast 4K Streaming Media Player,Technology,Audio & Video,28.0,69.99
+PRD-2001,ErgoFlex High-Back Mesh Office Chair,Furniture,Chairs,135.0,329.0
+PRD-2002,ApexLift Motorized Standing Desk (60x30),Furniture,Desks,260.0,549.0
+PRD-2003,ModuStore 3-Drawer Steel File Cabinet,Furniture,Storage,75.0,169.0
+PRD-2004,Lumina Dual Arm LED Desk Lamp,Furniture,Lighting,22.0,59.99
+PRD-2005,ZenSpace Acoustic Desk Privacy Screen,Furniture,Office Accessories,34.0,89.0
+PRD-2006,Executive Leather Conference Chair,Furniture,Chairs,190.0,419.0
+PRD-3001,Premium Recycled Copy Paper (10 Reams),Office Supplies,Paper,24.0,49.99
+PRD-3002,Heavy-Duty Cross-Cut Paper Shredder,Office Supplies,Equipment,65.0,149.5
+PRD-3003,EcoWrite Gel Pen Bulk Pack (Box of 50),Office Supplies,Writing Supplies,8.5,24.99
+PRD-3004,SmartLabel Thermal Label Printer,Office Supplies,Equipment,52.0,129.99
+PRD-3005,Magnetic Dry Erase Whiteboard (48x36),Office Supplies,Presentation,40.0,99.0
+PRD-3006,Heavy-Duty Packing Tape Dispenser Set,Office Supplies,Packaging,11.0,28.5

@@ -1,0 +1,9 @@
+region_id,region_name,country,zone,regional_manager
+REG-01,North America,United States,East,Sarah Jenkins
+REG-02,North America,United States,West,Michael Chang
+REG-03,North America,United States,Central,David Ross
+REG-04,North America,United States,South,Elena Gomez
+REG-05,Europe,United Kingdom,Northern Europe,Oliver Smith
+REG-06,Europe,Germany,Central Europe,Hannah Schmidt
+REG-07,Asia Pacific,India,South Asia,Aarav Sharma
+REG-08,Asia Pacific,Australia,Oceania,Liam Wilson
