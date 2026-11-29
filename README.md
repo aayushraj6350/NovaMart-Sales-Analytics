@@ -9,7 +9,8 @@
 > An enterprise-grade, omnichannel retail analytics project designed to evaluate sales revenue trends, product profitability, regional market dynamics, and customer lifetime value using **Microsoft Excel**, **SQL (ANSI/PostgreSQL)**, and **Microsoft Power BI**.
 
 ---
-https://novamart-sales-analytics.netlify.app/
+[Live Demo](https://novamart-sales-analytics.netlify.app/)   
+
 
 
 ## 📑 Project Navigation & Quick Links
